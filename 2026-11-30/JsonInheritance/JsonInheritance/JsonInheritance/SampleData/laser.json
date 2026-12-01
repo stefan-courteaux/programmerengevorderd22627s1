@@ -1,0 +1,7 @@
+{
+  "Type": "Laser",
+  "StringProp": "Laserpointer XL",
+  "BoolProp": false,
+  "IntProp": 5,
+  "IsDodelijk": false
+}

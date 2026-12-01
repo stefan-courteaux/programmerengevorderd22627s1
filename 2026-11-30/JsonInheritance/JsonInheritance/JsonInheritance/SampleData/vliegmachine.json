@@ -1,0 +1,7 @@
+{
+  "Type": "Vliegmachine",
+  "StringProp": "Boeing 737",
+  "BoolProp": true,
+  "IntProp": 189,
+  "CallSign": "KLM1234"
+}
