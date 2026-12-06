@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Unions.Api.Contracts/Unions.Api.Contracts.csproj" />
+  <Project Path="Unions.Api/Unions.Api.csproj" />
+  <Project Path="Unions.Business.Model/Unions.Business.Model.csproj" />
+  <Project Path="Unions.Business/Unions.Business.csproj" />
+  <Project Path="Unions.Data.DataModel/Unions.Data.DataModel.csproj" />
+  <Project Path="Unions.Data/Unions.Data.csproj" />
+</Solution>

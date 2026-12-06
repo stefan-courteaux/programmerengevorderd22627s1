@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Unions.Api.Contracts\Unions.Api.Contracts.csproj" />
+    <ProjectReference Include="..\Unions.Business.Model\Unions.Business.Model.csproj" />
+    <ProjectReference Include="..\Unions.Data\Unions.Data.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
